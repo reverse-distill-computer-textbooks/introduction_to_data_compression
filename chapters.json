@@ -1,0 +1,132 @@
+[
+  {
+    "file": "docs/start.md",
+    "title": "How to choose a compression method",
+    "part": "Orientation"
+  },
+  {
+    "file": "docs/01.md",
+    "title": "1. Fidelity and file size",
+    "part": "Lossless coding"
+  },
+  {
+    "file": "docs/02.md",
+    "title": "2. Modeling an exact representation",
+    "part": "Lossless coding"
+  },
+  {
+    "file": "docs/03.md",
+    "title": "3. Prefix trees for discrete symbols",
+    "part": "Lossless coding"
+  },
+  {
+    "file": "docs/04.md",
+    "title": "4. Interval coding and reproducible state",
+    "part": "Lossless coding"
+  },
+  {
+    "file": "docs/05.md",
+    "title": "5. Reusable phrases and dictionaries",
+    "part": "Lossless coding"
+  },
+  {
+    "file": "docs/06.md",
+    "title": "6. Context as a predictor",
+    "part": "Lossless coding"
+  },
+  {
+    "file": "docs/07.md",
+    "title": "7. Exact reconstruction of image samples",
+    "part": "Lossless coding"
+  },
+  {
+    "file": "docs/08.md",
+    "title": "8. How to measure lossy coding",
+    "part": "Lossy modeling and quantization"
+  },
+  {
+    "file": "docs/09.md",
+    "title": "9. Coding one measurement at a time",
+    "part": "Lossy modeling and quantization"
+  },
+  {
+    "file": "docs/10.md",
+    "title": "10. Building codebooks for groups of samples",
+    "part": "Lossy modeling and quantization"
+  },
+  {
+    "file": "docs/11.md",
+    "title": "11. Predictive coding for correlated samples",
+    "part": "Lossy modeling and quantization"
+  },
+  {
+    "file": "docs/12.md",
+    "title": "12. Signal mathematics for compression",
+    "part": "Transforms and wavelets"
+  },
+  {
+    "file": "docs/13.md",
+    "title": "13. Transform coding and coefficient budgets",
+    "part": "Transforms and wavelets"
+  },
+  {
+    "file": "docs/14.md",
+    "title": "14. Multirate subband coding",
+    "part": "Transforms and wavelets"
+  },
+  {
+    "file": "docs/15.md",
+    "title": "15. Wavelet representations across scales",
+    "part": "Transforms and wavelets"
+  },
+  {
+    "file": "docs/16.md",
+    "title": "16. Scalable images from wavelet coefficients",
+    "part": "Transforms and wavelets"
+  },
+  {
+    "file": "docs/17.md",
+    "title": "17. Perceptual coding for audio",
+    "part": "Audio and video"
+  },
+  {
+    "file": "docs/18.md",
+    "title": "18. Coding by modeling and reconstruction search",
+    "part": "Audio and video"
+  },
+  {
+    "file": "docs/19.md",
+    "title": "19. Prediction, transforms, and video streams",
+    "part": "Audio and video"
+  },
+  {
+    "file": "docs/app-a.md",
+    "title": "Probability for compression models",
+    "part": "Appendices"
+  },
+  {
+    "file": "docs/app-b.md",
+    "title": "Matrix operations for transform coding",
+    "part": "Appendices"
+  },
+  {
+    "file": "docs/app-c.md",
+    "title": "Lattice geometry and representative points",
+    "part": "Appendices"
+  },
+  {
+    "file": "docs/labs.md",
+    "title": "Compression labs: codes and integer lifting",
+    "part": "Practice and sources"
+  },
+  {
+    "file": "docs/review.md",
+    "title": "Compression self-checks",
+    "part": "Practice and sources"
+  },
+  {
+    "file": "docs/references.md",
+    "title": "Edition and sources",
+    "part": "Practice and sources"
+  }
+]
